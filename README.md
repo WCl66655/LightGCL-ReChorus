@@ -1,4 +1,4 @@
-# 第 9 组：LightGCL 在 ReChorus 上的复现
+# 第 7 组：LightGCL 在 ReChorus 上的复现
 
 本项目对应机器学习理论课大作业，复现 ICLR 2023 LightGCL，并在 ReChorus 的 Amazon Grocery 和 MovieLens-1M 数据集上对比框架自带的 BPRMF、LightGCN。**所有正式结果来自真实训练；pilot 为接口预检，不计入报告。**
 
@@ -77,6 +77,6 @@ Grocery 直接使用框架自带 TSV 文件。MovieLens-1M 从 GroupLens 下载�
 
 MovieLens-1M 由 prepare_data.py 从 GroupLens 下载，使用前请阅读随附 README.GroupLens.txt。离线时可将官方下载的 ml-1m.zip 放在 references 目录。作者一致性测试为可选项，需将上文指定版本的作者仓库检出到 reference-LightGCL 后运行 `python scripts/test_author_equivalence.py`。
 
-## 第 9 组分工
+## 第 7 组分工
 
 成员一负责论文研读、模型推导、LightGCL 接口实现、损失与梯度验证，并撰写原理和实现部分。成员二负责数据预处理与审计、基线和消融实验、全量排序复核，并撰写实验分析和制作图表。两人共同复核代码、结果与报告。

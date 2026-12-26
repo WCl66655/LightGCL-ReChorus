@@ -66,7 +66,7 @@ text = (REPORT / 'report_template.md').read_text(encoding='utf-8')
 for key, value in replacements.items():
     text = text.replace('{{' + key + '}}', value)
 assert '{{' not in text
-(REPORT / '第9组-LightGCL复现报告.md').write_text(text, encoding='utf-8')
+(REPORT / '第7组-LightGCL复现报告.md').write_text(text, encoding='utf-8')
 count = len(re.findall(r'[\u4e00-\u9fff]', text))
 (REPORT / 'report_check.json').write_text(json.dumps({'chinese_characters': count, 'figures': text.count('!['), 'identity_and_repository_pending': '待填写' in text}, indent=2), encoding='utf-8')
 assert 3000 <= count <= 5000, count
@@ -156,12 +156,12 @@ def footer(canvas, doc):
     canvas.line(57, 41, 538, 41)
     canvas.setFont(normal_font, 8)
     canvas.setFillColor(colors.HexColor('#587083'))
-    canvas.drawString(57, 28, '第 9 组  |  LightGCL / ReChorus')
+    canvas.drawString(57, 28, '第 7 组  |  LightGCL / ReChorus')
     canvas.drawRightString(538, 28, str(doc.page))
     canvas.restoreState()
 
-pdf = REPORT / '第9组-LightGCL复现报告.pdf'
+pdf = REPORT / '第7组-LightGCL复现报告.pdf'
 doc = SimpleDocTemplate(str(pdf), pagesize=(595.28, 841.89), leftMargin=57, rightMargin=57,
-                        topMargin=47, bottomMargin=55, title='第9组 LightGCL 在 ReChorus 框架上的复现与分析', author='第9组')
+                        topMargin=47, bottomMargin=55, title='第7组 LightGCL 在 ReChorus 框架上的复现与分析', author='第7组')
 doc.build(story, onFirstPage=footer, onLaterPages=footer)
 print('Created', pdf, 'Chinese chars:', count)

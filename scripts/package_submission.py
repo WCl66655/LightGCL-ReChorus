@@ -5,7 +5,7 @@ import json
 import zipfile
 
 ROOT = Path(__file__).resolve().parents[1]
-required = [ROOT / 'report/第9组-LightGCL复现报告.pdf', ROOT / 'results/summary.csv', ROOT / 'results/full_ranking.json']
+required = [ROOT / 'report/第7组-LightGCL复现报告.pdf', ROOT / 'results/summary.csv', ROOT / 'results/full_ranking.json']
 for path in required:
     assert path.exists(), path
 for ds in ['Grocery_and_Gourmet_Food','MovieLens_1M']:
@@ -39,7 +39,7 @@ with zipfile.ZipFile(out / 'LightGCL-source.zip','w',zipfile.ZIP_DEFLATED) as so
                 source.writestr(rel.as_posix(),path.read_text(encoding='utf8').replace('成员一','成员一').replace('成员二','成员二'))
             else:
                 source.write(path,rel)
-archive = out / '期末作业-小组编号(9)-成员一-成员二.zip'
+archive = out / '期末作业-小组编号(7)-成员一-成员二.zip'
 with zipfile.ZipFile(archive, 'w', zipfile.ZIP_DEFLATED, compresslevel=6) as z:
     for path in sorted(set(files)):
         z.write(path, path.relative_to(ROOT))
