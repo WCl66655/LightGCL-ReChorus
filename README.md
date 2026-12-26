@@ -1,6 +1,6 @@
 # 第 9 组：LightGCL 在 ReChorus 上的复现
 
-本项目对应推荐系统理论课大作业，复现 ICLR 2023 LightGCL，并在 ReChorus 的 Amazon Grocery 和 MovieLens-1M 数据集上对比框架自带的 BPRMF、LightGCN。**所有正式结果来自真实训练；pilot 为接口预检，不计入报告。**
+本项目对应机器学习理论课大作业，复现 ICLR 2023 LightGCL，并在 ReChorus 的 Amazon Grocery 和 MovieLens-1M 数据集上对比框架自带的 BPRMF、LightGCN。**所有正式结果来自真实训练；pilot 为接口预检，不计入报告。**
 
 ## 来源与复现边界
 
