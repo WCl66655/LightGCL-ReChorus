@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pkl
+*.pt
+references/ml-1m.zip
+reference-LightGCL/
+tmp/
+output/
+*.zip
+ReChorus/.git/
+ReChorus/data/MovieLens_1M/*.csv
+ReChorus/data/MovieLens_1M/item_id_mapping.json
+results/*console.log
